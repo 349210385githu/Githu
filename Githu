@@ -1,0 +1,12 @@
+import random
+
+def show_rule():
+  print("================================")
+  print("ROCK, PAPER, SCISSORS: TOURNAMENT")
+  print("================================")
+  print("Rules:")
+  print("Rock beats Scissors")
+  print("Paper beats Rock")
+  print("Scissors beats Paper")
+  print("First to 5 points wins the match!")
+  print("================================\n")
